@@ -119,14 +119,21 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
-# Environments
+# Environments & API Keys
 .env
+.env.*
+*.env
 .venv
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Any nested .env files
+**/.env
+**/secrets.*
+**/api_keys.*
 
 # Spyder project settings
 .spyderproject
